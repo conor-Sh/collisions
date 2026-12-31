@@ -1,0 +1,14 @@
+# Connection details for the local Docker Postgres.
+# Credentials come from the environment (your .env), so no passwords live in git.
+collisions:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: 127.0.0.1
+      port: 15432
+      user: "{{ env_var('POSTGRES_USER') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"
+      dbname: "{{ env_var('POSTGRES_DB') }}"
+      schema: analytics
+      threads: 4
