@@ -1,0 +1,13 @@
+name: collisions
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - jupyterlab>=4
+  - ipykernel
+  - pypdf
+  - psycopg
+  - pytest
+  - python-dotenv
+  - pip

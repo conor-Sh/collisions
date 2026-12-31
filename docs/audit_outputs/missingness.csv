@@ -1,0 +1,13 @@
+table,field,blank_rows,total_rows,blank_pct
+casualties,a_year,0,109562,0.0
+casualties,a_ref,0,109562,0.0
+casualties,v_id,1,109562,0.0009
+casualties,c_id,0,109562,0.0
+casualties,c_class,0,109562,0.0
+casualties,c_sever,0,109562,0.0
+collisions,a_year,0,70652,0.0
+collisions,a_ref,0,70652,0.0
+collisions,a_type,0,70652,0.0
+collisions,a_veh,0,70652,0.0
+collisions,a_cas,0,70652,0.0
+collisions,a_month,0,70652,0.0

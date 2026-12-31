@@ -1,0 +1,20 @@
+# Progress
+
+## Done
+- Chose PSNI collision dataset; descriptive/arithmetic analysis only, no causal/case-mix claims.
+- Locked question: volume vs KSI share (2013-15 vs 2023-25); split KSI-share effect into road-user mix (+3.3) vs within-group (+1138.1).
+- Scope excludes exposure rates, per-capita, ML, chatbot, case-mix adjustment, separate audit script; AI briefing optional after core.
+- Downloaded 2013-2025 sources; executed audit in src/00_data_audit.ipynb -> docs/audit_outputs/ (12 tables); wrote docs/data_audit.md + docs/question.md + docs/critical_subquestions.md.
+- Phase 1a: Docker Postgres (:15432) + raw schema running; src/ingest.py loaded all tables (collisions 70,652; casualties 109,562; vehicles 131,116; second run idempotent).
+- Phase 1b: ingest_runs logging added (one row per file); tests/test_ingest.py (4 tests: unique source keys, counts vs audit inventory, re-ingest idempotency, a_dcu/a_district columns) all pass (~2 min).
+
+## Next step
+- Phase 2: dbt staging/intermediate/marts + dbt tests.
+
+## Plan
+- Phase 1: Docker Postgres + idempotent ingestion + manifest + pytest. Phase 2: dbt staging/intermediate/marts + tests.
+- Phase 2b: GitHub Actions CI (Postgres + pytest + dbt build). Phase 3: 2-page Power BI + screenshots/PDF. Phase 4: README, decisions, limitations.
+
+## Gotchas
+- data/raw/ read-only; raw fields as text; never join casualties+vehicles before aggregating; pillion c_class=2 = motorcycle occupants.
+- Code/severity drift: year-aware STATS20 seeds; say "recorded KSI", not risk/causal; data/source is read-only input.

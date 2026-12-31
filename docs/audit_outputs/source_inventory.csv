@@ -1,0 +1,53 @@
+year,table,bytes,sha256,saved_path,manifest_sha_match,encoding,has_bom,rows,columns
+2013,collisions,509728,7a5811f4d28903a7b70abec47cf7a5e0c8f3fce3e6f89c0265636f123573aa58,data/source/psni_collisions/2013/collisions.csv,True,utf-8,False,5820.0,25.0
+2013,casualties,423523,a78475f80fa88d5381a0e7756671cdeefdafc7d50f93d83745b12a9c5b414e63,data/source/psni_collisions/2013/casualties.csv,True,utf-8,False,9187.0,14.0
+2013,vehicles,558645,c3f64be724e1ab4068596b2ca9c7d5e663b99df8364668579627356f23d5000d,data/source/psni_collisions/2013/vehicles.csv,True,utf-8,False,10597.0,17.0
+2013,data_guide,304952,b2e3a0f1eda40a80f3da98720ddcc12bd0dd5b7b42ca0abdc841010d4ac5acf9,data/source/psni_collisions/2013/data_guide.pdf,True,binary (PDF),False,,
+2014,collisions,464937,101c9121e843e9272061998d9d62f96aa8908e7090be93fb2db2ec643d2e3736,data/source/psni_collisions/2014/collisions.csv,True,utf-8,False,6085.0,25.0
+2014,casualties,327960,17cb685dfeeac1e1f8b4e1b826e2ca7fd8cbf8c8922f0a5ebeacfa0802c36e0c,data/source/psni_collisions/2014/casualties.csv,True,utf-8,False,9388.0,14.0
+2014,vehicles,462607,41e84eaf8caa93cfdd19931383a2167a4c4a0f09a17a91de774b50a4093f5bcd,data/source/psni_collisions/2014/vehicles.csv,True,utf-8,False,11133.0,17.0
+2014,data_guide,1088652,b0c99a925bca49ca3bb9a602962f27a62dc023a26d1e35a34954e3f6c524ee9e,data/source/psni_collisions/2014/data_guide.pdf,True,binary (PDF),False,,
+2015,collisions,469770,e4bd1e5a3d4c21338313cae0c7a8eca9cdccd82d069bfc4299af1aa53aa055d7,data/source/psni_collisions/2015/collisions.csv,True,utf-8,False,6147.0,25.0
+2015,casualties,340200,aeca83fec416c26b9b2ae88f5d465e4bc87408a026bcb539caac3df1219e9e7f,data/source/psni_collisions/2015/casualties.csv,True,utf-8,False,9737.0,14.0
+2015,vehicles,470733,2d08c2fc3d080eaecc3a70ed792e1431eab06e6d9b628f96a0046a07923421fe,data/source/psni_collisions/2015/vehicles.csv,True,utf-8,False,11329.0,17.0
+2015,data_guide,358291,8190d82a09fedf085557da76dc7878efc19ccbdb4cd20a880b7676c206fa6864,data/source/psni_collisions/2015/data_guide.pdf,True,binary (PDF),False,,
+2016,collisions,475696,d371563f3ae0366a82f8ad0dc49697e6aae48fdb7b900a417f6ee006b39a66a2,data/source/psni_collisions/2016/collisions.csv,True,utf-8,False,6225.0,25.0
+2016,casualties,334931,c7df9f081a9c1e4f442a2e692cad46c07075a4a2ff639a854301ddad62818a8e,data/source/psni_collisions/2016/casualties.csv,True,utf-8,False,9591.0,14.0
+2016,vehicles,483379,4a5949e3791bc8bb4e7a66d243c1e290a4a91130b1c81b333906a096cd06e765,data/source/psni_collisions/2016/vehicles.csv,True,utf-8,False,11645.0,17.0
+2016,data_guide,318408,9ac9590515b16b2d8895ac6df03436223a19d7c8f225ffd54a5b81b3398357ae,data/source/psni_collisions/2016/data_guide.pdf,True,binary (PDF),False,,
+2017,collisions,464817,dbfec9db0b203fe41ce6d399739e8f97464b57d4387a0d558dad47500cbea3cc,data/source/psni_collisions/2017/collisions.csv,True,utf-8-sig,True,6081.0,25.0
+2017,casualties,320564,f74e56a75aec56481879b7227a4a9baa4e1476cf885b4c96b1caabc91b6f88af,data/source/psni_collisions/2017/casualties.csv,True,utf-8-sig,True,9184.0,14.0
+2017,vehicles,469236,ac42e2d801c8320f8564c9ae1940d576fb467e8077f1ecb5bc8f24d859d3f9dd,data/source/psni_collisions/2017/vehicles.csv,True,utf-8-sig,True,11299.0,17.0
+2017,data_guide,320717,235179054a8e3112e47dbe9a8da2099b1082c19cf5c024ecde82043f16f6f984,data/source/psni_collisions/2017/data_guide.pdf,True,binary (PDF),False,,
+2018,collisions,439360,02237ec00fb17cdbeeff6483c7bb2cc8c92876b89e9e5df1b3341cc1dce8a49d,data/source/psni_collisions/2018/collisions.csv,True,utf-8,False,5749.0,25.0
+2018,casualties,304505,4afc308521f8d5910ed46801370604d673da8dd7a6836e1fde3035e8cabef165,data/source/psni_collisions/2018/casualties.csv,True,utf-8-sig,True,8720.0,14.0
+2018,vehicles,446863,9d52800121b1e91d111d5396771f06bad99769efbd8d1dcef825ab35cfb9a853,data/source/psni_collisions/2018/vehicles.csv,True,utf-8-sig,True,10762.0,17.0
+2018,data_guide,320928,d965144873ae79456fc49ea4d0bdce0f99f8f4343b761cd372e19c991cbed1c3,data/source/psni_collisions/2018/data_guide.pdf,True,binary (PDF),False,,
+2019,collisions,433681,c96be53351e0345a30207f53e8f3af0d20a1f2c7cc79bd4cff6eb0a100888801,data/source/psni_collisions/2019/collisions.csv,True,utf-8-sig,True,5676.0,25.0
+2019,casualties,309692,3ea1a820ef7e7a9aab47af7bb697664c75d1441ed98f51d79e4c981ba2d7eccf,data/source/psni_collisions/2019/casualties.csv,True,utf-8-sig,True,8872.0,14.0
+2019,vehicles,440197,17fda750363eb2a0049388558eb5f8cdae88580a483de17adda421ff1bd4e017,data/source/psni_collisions/2019/vehicles.csv,True,utf-8-sig,True,10602.0,17.0
+2019,data_guide,320752,bed63dcb9dbf1c7321a88eb273f875b42e41656ca36a54168f19b467d89976a7,data/source/psni_collisions/2019/data_guide.pdf,True,binary (PDF),False,,
+2020,collisions,322592,02485fac9582fe1b961782e58650104a0ca68b18aa26c403f0229bf53c178487,data/source/psni_collisions/2020/collisions.csv,True,utf-8-sig,True,4223.0,25.0
+2020,casualties,225961,e27beb8c3e7b9e79fc366f555a48203173668ac99acd7b5ff2c34d0df5c75327,data/source/psni_collisions/2020/casualties.csv,True,utf-8-sig,True,6487.0,14.0
+2020,vehicles,324718,fb7074a80d75ff4b8d1f67a8843d60e6e8f6d1911738ae54c7f01910726c4a47,data/source/psni_collisions/2020/vehicles.csv,True,utf-8-sig,True,7828.0,17.0
+2020,data_guide,396789,3f31cafa7ec44563d524a6f693d7529d956d2ffb01f57b3d0cf635e88f43589a,data/source/psni_collisions/2020/data_guide.pdf,True,binary (PDF),False,,
+2021,collisions,359490,b7c01be87ad90fd4b8476d6d94bef8945081c35e2c91b41782939945c527bf14,data/source/psni_collisions/2021/collisions.csv,True,utf-8-sig,True,4704.0,25.0
+2021,casualties,250867,f9bddd496381600a1a3b06d6e2c11fc849d6ef6f6d64367ae295dca304798f5e,data/source/psni_collisions/2021/casualties.csv,True,utf-8-sig,True,7192.0,14.0
+2021,vehicles,362557,019c8548bfe0fad9571ede30b4046a2a6be96153415d62c66adf246739819b74,data/source/psni_collisions/2021/vehicles.csv,True,utf-8-sig,True,8729.0,17.0
+2021,data_guide,396824,5a87de708506b6a42bedfb261f0994ad5f49599252414f6150c7c264a1cc2f3d,data/source/psni_collisions/2021/data_guide.pdf,True,binary (PDF),False,,
+2022,collisions,390913,99d3ac7cdcecd7186b13d9a0504e2032b67f8228c7391ddad0ed229d2b4870c3,data/source/psni_collisions/2022/collisions.csv,True,utf-8-sig,True,5116.0,25.0
+2022,casualties,273827,47e978da85008795156335822b9aeaab3235ceb763cd02f0855e6ae6651ac332,data/source/psni_collisions/2022/casualties.csv,True,utf-8-sig,True,7846.0,14.0
+2022,vehicles,397627,f9fe938bf5c2b425cd115f4b39dce62c4831c5abc179c91e9679ded6b6d08267,data/source/psni_collisions/2022/vehicles.csv,True,utf-8-sig,True,9570.0,17.0
+2022,data_guide,260156,1106543b95eca30e99305ae4253e7cf2b057f52f69a8432817a35e05997d7b6a,data/source/psni_collisions/2022/data_guide.pdf,True,binary (PDF),False,,
+2023,collisions,386686,0cf09ebf9e8b88078eaacf173d0b83cf97363de6d294e8732d3ab8fc01eec2a3,data/source/psni_collisions/2023/collisions.csv,True,utf-8-sig,True,5058.0,25.0
+2023,casualties,278649,d1818d986cb9055feaf7f638d9f8ad79650bda0ce76d93aeba53e0ef19806794,data/source/psni_collisions/2023/casualties.csv,True,utf-8-sig,True,7985.0,14.0
+2023,vehicles,390551,5a5ac69584f29f47d43d84ca49408924ee1955dc5838a38356100e18fbdc63a3,data/source/psni_collisions/2023/vehicles.csv,True,utf-8-sig,True,9406.0,17.0
+2023,data_guide,260473,44fee5e1518becadcaa63277dad0550969c476c8a99477c5094fd0e4c09a13b3,data/source/psni_collisions/2023/data_guide.pdf,True,binary (PDF),False,,
+2024,collisions,363232,a929ecafbdc3dc57503a449c0c53546cafd3c4c2a469dc073417b64b6509d54f,data/source/psni_collisions/2024/collisions.csv,True,utf-8-sig,True,4753.0,25.0
+2024,casualties,261588,88633f800a7856d094da201a7d13b7d5c8df5ab11b93a9c0d2cb0203cde10d23,data/source/psni_collisions/2024/casualties.csv,True,utf-8-sig,True,7494.0,14.0
+2024,vehicles,366297,88c830d8db291c9f69a88d1647b48af48d6a7242a65d98b6b6183a66ba66a74b,data/source/psni_collisions/2024/vehicles.csv,True,utf-8-sig,True,8822.0,17.0
+2024,data_guide,391523,bb59cc52605b1dfd08ea2d8dd7bf31480267b004ddd557e830a9708492c5c711,data/source/psni_collisions/2024/data_guide.pdf,True,binary (PDF),False,,
+2025,collisions,383402,5f127adc7f04eb7618db6192c916a30f93a28fac221db7d888e9dd18bea8e276,data/source/psni_collisions/2025/collisions.csv,True,utf-8-sig,True,5015.0,25.0
+2025,casualties,274966,dff32af63761ad26d878a8b0adcd0b97166a2da056ea2abe5022d876f1b4cfff,data/source/psni_collisions/2025/casualties.csv,True,utf-8-sig,True,7879.0,14.0
+2025,vehicles,390269,a82439a4877a1fe40e4cfb6dd634d201ed759dc8ad3d110dc7eee2224a383d86,data/source/psni_collisions/2025/vehicles.csv,True,utf-8-sig,True,9394.0,17.0
+2025,data_guide,395584,18fe6d2eb687654b69152d2ea32f08732f3373954eb810126b9534f55a8b7720,data/source/psni_collisions/2025/data_guide.pdf,True,binary (PDF),False,,
