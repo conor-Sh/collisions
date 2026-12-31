@@ -8,8 +8,11 @@
 - Phase 1a: Docker Postgres (:15432) + raw schema running; src/ingest.py loaded all tables (collisions 70,652; casualties 109,562; vehicles 131,116; second run idempotent).
 - Phase 1b: ingest_runs logging added (one row per file); tests/test_ingest.py (4 tests: unique source keys, counts vs audit inventory, re-ingest idempotency, a_dcu/a_district columns) all pass (~2 min).
 
+- Phase 2 step 1: dbt project skeleton in dbt/ (profiles.yml reads .env creds via env_var; dbt debug passes; dbt-core 1.10.23 + dbt-postgres 1.10.2 pinned in environment.yml). Run dbt from dbt/ with .env exported.
+- Phase 2 step 2: sources.yml + 3 staging views (stg_collisions 70,652; stg_casualties 109,562; stg_vehicles 131,116) build; dbt tests not started.
+
 ## Next step
-- Phase 2 step 1: dbt project skeleton in dbt/ (profiles.yml reads .env creds via env_var; dbt debug passes; dbt-core 1.10.23 + dbt-postgres 1.10.2 pinned in environment.yml). dbt must be run from dbt/ with .env exported (or --profiles-dir).
+- Discuss then build intermediate models (int_casualties: is_ksi, road_user_group, period; decide where code mappings live).
 
 ## Plan
 - Phase 1: Docker Postgres + idempotent ingestion + manifest + pytest. Phase 2: dbt staging/intermediate/marts + tests.
