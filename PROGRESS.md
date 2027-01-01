@@ -13,8 +13,10 @@
 
 - Phase 2 step 3: int_casualties view (is_ksi, road_user_group, period; inline case mapping, no seed). 109,562 rows, 0 null groups; KSI 2,351 / 3,081 matches severity_mix.csv.
 
+- Phase 2 step 4a: marts mart_period_metrics, mart_monthly_metrics (156 rows), mart_road_user_contributions (mix +3.3, within +1138.1) built and match audit.
+
 ## Next step
-- Build mart tables: period metrics, decomposition (volume vs KSI share, exact reconciliation), road-user contributions (mix vs within-group).
+- User writes mart_decomposition (from mart_period_metrics; volume -411, share +1141, total +730); then dbt tests, dbt build, commit.
 
 ## Plan
 - Phase 1: Docker Postgres + idempotent ingestion + manifest + pytest. Phase 2: dbt staging/intermediate/marts + tests.
