@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: stg_collisions
+    columns:
+      - name: source_year
+        data_tests: [not_null]
+      - name: collision_ref
+        data_tests: [not_null]
+      - name: district
+        data_tests: [not_null]
+
+  - name: stg_casualties
+    columns:
+      - name: casualty_ref
+        data_tests: [not_null]
+      - name: severity
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['1', '2', '3']
+      - name: c_class
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['1', '2', '3', '4', '5', '6', '7']
+
+  - name: stg_vehicles
+    columns:
+      - name: vehicle_id
+        data_tests: [not_null]

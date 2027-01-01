@@ -15,8 +15,11 @@
 
 - Phase 2 step 4a: marts mart_period_metrics, mart_monthly_metrics (156 rows), mart_road_user_contributions (mix +3.3, within +1138.1) built and match audit.
 
+- Phase 2 step 4b: mart_decomposition built by user (-411.4 / +1141.4 / +730, reconciles); 23 schema tests + 4 singular tests; dbt build PASS=31.
+- Phase 2b: .github/workflows/ci.yml written (postgres:17-alpine service on 15432, setup-miniconda from environment.yml, schema -> ingest -> pytest -> dbt build); not yet verified on GitHub.
+
 ## Next step
-- User writes mart_decomposition (from mart_period_metrics; volume -411, share +1141, total +730); then dbt tests, dbt build, commit.
+- Commit + push; watch first GitHub Actions run and fix any CI-only issues.
 
 ## Plan
 - Phase 1: Docker Postgres + idempotent ingestion + manifest + pytest. Phase 2: dbt staging/intermediate/marts + tests.

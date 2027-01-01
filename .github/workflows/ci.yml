@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    # Same image as docker-compose.yml. Port 15432 matches the local setup, so
+    # ingest.py and dbt/profiles.yml work in CI without any changes.
+    # The credentials are throwaway values for this disposable container.
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: collisions
+          POSTGRES_USER: collisions
+          POSTGRES_PASSWORD: ci-password
+        ports:
+          - 15432:5432
+        options: >-
+          --health-cmd "pg_isready -U collisions -d collisions"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      POSTGRES_DB: collisions
+      POSTGRES_USER: collisions
+      POSTGRES_PASSWORD: ci-password
+      CI: true
+
+    defaults:
+      run:
+        shell: bash -el {0}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          environment-file: environment.yml
+          activate-environment: collisions
+
+      - name: Create raw schema
+        run: |
+          python - <<'PY'
+          import os, psycopg
+          conn = psycopg.connect(
+              host="127.0.0.1",
+              port=15432,
+              dbname=os.environ["POSTGRES_DB"],
+              user=os.environ["POSTGRES_USER"],
+              password=os.environ["POSTGRES_PASSWORD"],
+          )
+          for statement in open("sql/001_raw_schema.sql").read().split(";"):
+              if statement.strip():
+                  conn.execute(statement)
+          conn.commit()
+          PY
+
+      - name: Ingest raw data
+        run: python src/ingest.py
+
+      - name: Run pytest
+        run: python -m pytest -q
+
+      - name: dbt build
+        working-directory: dbt
+        run: dbt build

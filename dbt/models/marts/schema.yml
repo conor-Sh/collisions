@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: mart_period_metrics
+    columns:
+      - name: period
+        data_tests: [unique, not_null]
+
+  - name: mart_monthly_metrics
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+
+  - name: mart_road_user_contributions
+    columns:
+      - name: road_user_group
+        data_tests: [unique, not_null]
